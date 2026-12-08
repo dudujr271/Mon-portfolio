@@ -17,7 +17,7 @@ export default function Hero() {
           <div className="btns">
             <a className="btn pr" href="#portfolio">Voir mes projets</a>
             <a className="btn" href="#contact">Me contacter</a>
-             <a className="btn" href="/cv.pdf" download>Télécharger mon CV</a>
+             <a className="btn" href={import.meta.env.BASE_URL + "/cv.pdf"} download>Télécharger mon CV</a>
           </div>
           <SocialLinks />
         </div>
