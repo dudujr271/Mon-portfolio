@@ -11,7 +11,7 @@ const D = {
   prenoms: "Abdoulaye",
   nomFamille: "Yaré Fall",
   court: "AYF/WEB",
-  photo: import.meta.env.BASE_URL + "/photo.jpg", 
+  photo: import.meta.env.BASE_URL + "photo.jpg", 
   roles: ["Développeur Web", "Créateur d'interfaces", "Responsable numérique", "Volontaire JOJ Dakar 2026"],
   intro:
     "Je conçois des sites et des outils numériques rapides et soignés. Volontaire aux JOJ Dakar 2026, je pilote aujourd'hui le numérique, les systèmes et l'innovation de l'association Jambaar 2026 du Sénégal.",
