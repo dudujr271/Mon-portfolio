@@ -1,0 +1,8 @@
+.tl{max-width:760px;margin:0 auto;position:relative;padding-left:34px}
+.tl:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--cy),transparent)}
+.tl .card{margin-bottom:22px;position:relative}
+.tl .card:before{content:"";position:absolute;left:-34px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--cy);box-shadow:0 0 14px var(--cy)}
+.when{font:500 13px 'JetBrains Mono';color:var(--cy)}
+.tl h3{font-size:22px;margin:6px 0 4px}
+.lieu{color:#aab8d6;font-size:15px;margin-bottom:8px}
+.tl p{margin:0 0 12px;color:var(--mu)}

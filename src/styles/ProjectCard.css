@@ -1,0 +1,23 @@
+.pimg {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.plinks {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.plinks a {
+  color: #78c8ff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.plinks a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,4 @@
+.tabs{display:flex;justify-content:center;gap:8px;margin-bottom:36px}
+.tabs button{padding:10px 22px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--mu);cursor:pointer;font:700 14px 'DM Sans'}
+.tabs button.on{background:var(--bl);color:#fff;border-color:transparent;box-shadow:0 6px 22px rgba(47,107,255,.4)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}

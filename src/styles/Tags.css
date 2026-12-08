@@ -1,0 +1,2 @@
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{padding:3px 12px;border-radius:999px;font-size:13px;border:1px solid rgba(47,107,255,.5);background:rgba(47,107,255,.12);color:#b9ccff}

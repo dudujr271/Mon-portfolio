@@ -1,0 +1,6 @@
+.cform{max-width:620px;margin:0 auto;display:grid;gap:14px}
+.cform input,.cform textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:#fff;font:inherit}
+.cform input::placeholder,.cform textarea::placeholder{color:#6b7896}
+.cform .btn{justify-self:stretch;padding:15px}
+.info{text-align:center;color:var(--mu);margin-top:26px}
+.info a{color:var(--cy)}

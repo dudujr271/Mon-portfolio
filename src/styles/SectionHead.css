@@ -1,0 +1,4 @@
+.head{text-align:center;margin-bottom:48px}
+.head h2{font-size:clamp(32px,5vw,52px)}
+.head h2 span{color:var(--cy)}
+.head p{color:var(--mu);margin:10px 0 0}
